@@ -743,6 +743,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 .v-sep p{font-size:20px;line-height:1.45;max-width:760px;margin:0;font-weight:500}
 .v-sep + .lancement{padding-top:72px}
 .nav-links a.nav-v2{color:var(--orange)}
+body.sans-bandeau{--h-bandeau:0px}
 </style>
 </head>
 <body>
@@ -780,14 +781,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
   <div class="nav-progress" id="navProgress"></div>
 </nav>
 
-<div class="bandeau-v2" id="bandeauV2" role="region" aria-label="Annonce : version 2 en février 2027">
-  <div class="bandeau-piste">
-    <div class="bandeau-lot"><span class="pt" aria-hidden="true"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#version2">Voir ce qui arrive →</a></div>
-    <div class="bandeau-lot" aria-hidden="true"><span class="pt"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#version2" tabindex="-1">Voir ce qui arrive →</a></div>
-  </div>
-  <button class="fermer" type="button" aria-label="Masquer l'annonce" onclick="document.body.classList.add('sans-bandeau');try{localStorage.setItem('bandeauV2','off')}catch(e){}">×</button>
-</div>
-<script>try{if(localStorage.getItem('bandeauV2')==='off')document.body.classList.add('sans-bandeau')}catch(e){}</script>
+<script>document.body.classList.add('sans-bandeau')</script>
 
 <!-- ════ HERO ════ -->
 <section class="hero">
@@ -926,6 +920,75 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
             </button>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ DÉJÀ EN SERVICE — évolutions 2026 de la version 1 (site 2.4.01) ════ -->
+<section class="section news" id="en-service">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Déjà en service</div>
+    <h2 class="section-title reveal d1">
+      Ce que l'atelier a demandé, <span class="accent">livré.</span>
+    </h2>
+    <p class="section-sub reveal d2">
+      Chaque évolution de Track-Op naît d'une demande des ateliers qui s'en servent, éprouvée en production avant d'être livrée. Voici celles de 2026.
+    </p>
+    <div class="news-grid reveal">
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Une page « Aujourd'hui » sur l'écran d'atelier</h3>
+        <p>La TV s'ouvre sur la journée : les <strong>rendez-vous du jour</strong>, prêts ou pas, ce qui doit sortir ce soir, et pour chacun ses pointages de la veille. Une personne absente ou sans fiche n'a pas de page.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Pointer en un appui</h3>
+        <p>Sur sa propre page, <strong>OK à la télécommande</strong> valide l'étape à son nom. Un second appui rattrape l'étape oubliée. Avant chaque essayage, un collègue contrôle.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Le bilan de fin de journée</h3>
+        <p>À la fermeture, l'écran liste ce qui n'est pas pointé, pas prêt ou sans nouvelles. Le responsable présent <strong>signe le bilan</strong>. Non signé, il revient le lendemain matin.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Les noms de famille chiffrés</h3>
+        <p>Le nom complet du patient est <strong>chiffré sur vos postes</strong> avec une phrase que seule votre équipe connaît. Le serveur, l'écran d'atelier et les sauvegardes ne voient que « Jean DUP. ».</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Une mise en route guidée</h3>
+        <p>Un nouvel atelier se configure en <strong>huit écrans</strong> : atelier, équipe, appareils, lieux, écran, noms, comptes, récapitulatif. Chaque nouveauté d'affichage s'active quand l'équipe est prête.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Les nouveautés, version par version</h3>
+        <p>Une page <strong>Mises à jour</strong> dans l'administration liste ce que chaque version apporte. Un écran d'atelier peut garder son affichage d'avant : le code se met à jour, l'écran ne change pas.</p>
+      </div>
+      <div class="how-card">
+        <h3>La charge, heure par heure</h3>
+        <p>Pour chaque personne : les heures qui restent en rectification, fabrication et finitions, le rythme à tenir et la <strong>marge avant l'échéance la plus serrée</strong>. Absences et jours d'école déduits.</p>
+      </div>
+      <div class="how-card">
+        <h3>Des alertes avant le problème</h3>
+        <p><strong>Prêt la veille</strong> du rendez-vous, retards, fiches <strong>sans nouvelles depuis plusieurs jours</strong>, appareils en essai chez le patient, fiches sans technicien, départ de l'alternant à l'école.</p>
+      </div>
+      <div class="how-card">
+        <h3>Le pont vers le secrétariat</h3>
+        <p>À la livraison, chaque appareil reçoit son <strong>numéro de fabrication</strong> et son QR code de traçabilité. Le secrétariat retrouve tous les numéros sur une page dédiée et coche ceux reportés au dossier client.</p>
+      </div>
+      <div class="how-card">
+        <h3>Valider à la télécommande</h3>
+        <p>Depuis l'écran d'atelier, on fait avancer une étape sans quitter l'établi : la fiche, l'issue, <strong>qui valide</strong>. Le contrôle qualité s'intercale quand l'étape le demande.</p>
+      </div>
+      <div class="how-card">
+        <h3>Des accès personnels</h3>
+        <p>Un compte par personne, des <strong>postes approuvés</strong> par l'administrateur, une session qui se ferme seule sur les postes partagés, et des droits qui suivent les rôles.</p>
+      </div>
+      <div class="how-card">
+        <h3>L'alternance, prévue</h3>
+        <p>Un rôle à part entière : présence lue dans l'agenda de l'école, travail confié par un applicateur, et un rappel la veille de ce qui reste à son nom.</p>
       </div>
     </div>
   </div>
@@ -1316,12 +1379,12 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 <!-- ════ NOUVEAUTÉS — V2 février 2027 + 2026 (site 2.0.00) ════ -->
 <section class="section news" id="nouveautes">
   <div class="section-inner">
-    <div class="eyebrow reveal">02 — Les nouveautés</div>
+    <div class="eyebrow reveal">Version 2 — Les nouveautés</div>
     <h2 class="section-title reveal d1">
-      Ce que l'atelier a demandé, <span class="accent">livré.</span>
+      Ce qui arrive <span class="accent">en février.</span>
     </h2>
     <p class="section-sub reveal d2">
-      Chaque évolution de Track-Op naît d'une demande des ateliers qui s'en servent, éprouvée en production avant d'être livrée. Track-Op tourne aujourd'hui dans plusieurs ateliers, en orthopédie et en podologie. Voici ce qui arrive en février, puis les évolutions de 2026.
+      Track-Op tourne aujourd'hui dans plusieurs ateliers, en orthopédie et en podologie. Voici ce que la version 2 leur apporte.
     </p>
 
     <div class="v2-bloc reveal">
@@ -1345,63 +1408,6 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
       <p class="v2-pied">Disponible en février 2027. Les ateliers déjà abonnés passent à la V2 à tarif avantageux. Track-Op est une marque déposée de C-TER.</p>
     </div>
 
-    <p class="section-sub reveal d2">Et celles de 2026, déjà en service :</p>
-    <div class="news-grid reveal">
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Une page « Aujourd'hui » sur l'écran d'atelier</h3>
-        <p>La TV s'ouvre sur la journée : les <strong>rendez-vous du jour</strong>, prêts ou pas, ce qui doit sortir ce soir, et pour chacun ses pointages de la veille. Une personne absente ou sans fiche n'a pas de page.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Pointer en un appui</h3>
-        <p>Sur sa propre page, <strong>OK à la télécommande</strong> valide l'étape à son nom. Un second appui rattrape l'étape oubliée. Avant chaque essayage, un collègue contrôle.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Le bilan de fin de journée</h3>
-        <p>À la fermeture, l'écran liste ce qui n'est pas pointé, pas prêt ou sans nouvelles. Le responsable présent <strong>signe le bilan</strong>. Non signé, il revient le lendemain matin.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Les noms de famille chiffrés</h3>
-        <p>Le nom complet du patient est <strong>chiffré sur vos postes</strong> avec une phrase que seule votre équipe connaît. Le serveur, l'écran d'atelier et les sauvegardes ne voient que « Jean DUP. ».</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Une mise en route guidée</h3>
-        <p>Un nouvel atelier se configure en <strong>huit écrans</strong> : atelier, équipe, appareils, lieux, écran, noms, comptes, récapitulatif. Chaque nouveauté d'affichage s'active quand l'équipe est prête.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Les nouveautés, version par version</h3>
-        <p>Une page <strong>Mises à jour</strong> dans l'administration liste ce que chaque version apporte. Un écran d'atelier peut garder son affichage d'avant : le code se met à jour, l'écran ne change pas.</p>
-      </div>
-      <div class="how-card">
-        <h3>La charge, heure par heure</h3>
-        <p>Pour chaque personne : les heures qui restent en rectification, fabrication et finitions, le rythme à tenir et la <strong>marge avant l'échéance la plus serrée</strong>. Absences et jours d'école déduits.</p>
-      </div>
-      <div class="how-card">
-        <h3>Des alertes avant le problème</h3>
-        <p><strong>Prêt la veille</strong> du rendez-vous, retards, fiches <strong>sans nouvelles depuis plusieurs jours</strong>, appareils en essai chez le patient, fiches sans technicien, départ de l'alternant à l'école.</p>
-      </div>
-      <div class="how-card">
-        <h3>Le pont vers le secrétariat</h3>
-        <p>À la livraison, chaque appareil reçoit son <strong>numéro de fabrication</strong> et son QR code de traçabilité. Le secrétariat retrouve tous les numéros sur une page dédiée et coche ceux reportés au dossier client.</p>
-      </div>
-      <div class="how-card">
-        <h3>Valider à la télécommande</h3>
-        <p>Depuis l'écran d'atelier, on fait avancer une étape sans quitter l'établi : la fiche, l'issue, <strong>qui valide</strong>. Le contrôle qualité s'intercale quand l'étape le demande.</p>
-      </div>
-      <div class="how-card">
-        <h3>Des accès personnels</h3>
-        <p>Un compte par personne, des <strong>postes approuvés</strong> par l'administrateur, une session qui se ferme seule sur les postes partagés, et des droits qui suivent les rôles.</p>
-      </div>
-      <div class="how-card">
-        <h3>L'alternance, prévue</h3>
-        <p>Un rôle à part entière : présence lue dans l'agenda de l'école, travail confié par un applicateur, et un rappel la veille de ce qui reste à son nom.</p>
-      </div>
-    </div>
     <div class="news-cta reveal">
       <a href="presentation/" class="btn btn-primary">Voir la présentation complète <span class="arrow">→</span></a>
       <span>Chaque écran, capture à l'appui, sur un atelier de démonstration.</span>
@@ -1454,7 +1460,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 
 <!-- ════ FOOTER ════ -->
 <footer>
-<!-- version du site : 2.4.00 -->
+<!-- version du site : 2.4.01 -->
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-logo">
