@@ -723,6 +723,17 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 .v2-shots img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line-strong)}
 .v2-shots figcaption{margin-top:8px;font-size:13.5px;line-height:1.45;color:var(--text-mute)}
 @media(max-width:600px){.v2-bloc{padding:20px}}
+
+/* ── Atouts (site 2.3.00) ── */
+.forces-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.force{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.035);padding:26px 24px 24px}
+.force .n{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:var(--orange);color:#111315;font:900 21px Archivo,sans-serif;margin-bottom:16px}
+.force h3{font:800 24px/1.1 Archivo,sans-serif;letter-spacing:-.4px;margin:0 0 10px;color:var(--text)}
+.force p{font-size:16.5px;line-height:1.5;margin:0;color:var(--text-mute)}
+.force .opt{display:inline-block;margin-top:12px;font:600 12px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--orange)}
+.forces-vis{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.forces-vis img{width:100%;height:auto;display:block}
+@media(max-width:900px){.forces-grid{grid-template-columns:1fr}.forces-vis{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -828,14 +839,14 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
   <div class="hero-inner">
     <div class="hero-tag reveal">
       <span class="pulse"></span>
-      EN FONCTION CHEZ OE3D GUYANE
+      EN ATELIER, TOUS LES JOURS
     </div>
     <h1 class="reveal d1">
-      Le planning <span class="accent">clair,</span><br>
-      d'un coup d'œil.
+      Chaque étape <span class="accent">validée.</span><br>
+      Chaque appareil suivi.
     </h1>
     <p class="hero-sub reveal d2">
-      Le logiciel de planification en temps réel des ateliers d'orthoprothèse et de podo-orthèse. <strong style="color:var(--text)">Les noms de vos patients sont chiffrés sur vos postes</strong>, vous seul pouvez les lire.
+      Track-Op est le logiciel d'atelier des orthoprothésistes et des podo-orthésistes : indépendants, petites et moyennes structures. Qui a fait quoi, et quand, du rendez-vous à la livraison. <strong style="color:var(--text)">Vos étapes, pas les nôtres.</strong>
     </p>
     <div class="hero-cta-row reveal d3">
       <a href="#contact" class="btn btn-primary">
@@ -844,7 +855,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
       </a>
       <a href="#video" class="btn btn-ghost">▶ Track-Op en 2 minutes</a>
       <a href="https://trackop-demo.pages.dev/demo-acces.html" class="btn btn-ghost">🎟 J'ai un code — essayer en ligne</a>
-      <a href="#demo" class="btn btn-ghost">Voir le produit</a>
+      <a href="#forces" class="btn btn-ghost">Voir ce qu'il fait</a>
     </div>
 
     <div class="hero-visual reveal">
@@ -852,10 +863,35 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
     </div>
 
     <div class="trust-strip reveal">
-      <span><strong>Noms des patients chiffrés</strong> · sur vos postes</span>
-      <span><strong>Marque INPI</strong> N° 5260665</span>
-      <span><strong>Une base par atelier</strong></span>
+      <span><strong>Validation</strong> · établi, écran, téléphone</span>
+      <span><strong>Suivi</strong> · en direct</span>
+      <span><strong>Traçabilité</strong> · datée, étape par étape</span>
       <span><strong>by C-Ter</strong> · Guyane</span>
+    </div>
+  </div>
+</section>
+
+<!-- ════ ATOUTS (site 2.3.00) ════ -->
+<section class="section" id="forces">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Ce que fait Track-Op</div>
+    <h2 class="section-title reveal d1">
+      Validation, suivi, <span class="accent">souplesse.</span>
+    </h2>
+    <p class="section-sub reveal d2">
+      Un appareil n'avance pas tout seul : quelqu'un le valide. Track-Op garde la trace de chaque étape et la montre à tout l'atelier.
+    </p>
+    <div class="forces-grid reveal">
+      <div class="force"><span class="n">1</span><h3>Validation</h3><p>Chaque étape se valide à l'établi, sur l'écran d'atelier ou au téléphone. Datée, au nom de celui qui l'a faite.</p></div>
+      <div class="force"><span class="n">2</span><h3>Suivi en direct</h3><p>Tout l'atelier voit où en est chaque appareil, du rendez-vous à la livraison. Le secrétariat et l'applicateur en tournée aussi.</p></div>
+      <div class="force"><span class="n">3</span><h3>Souplesse</h3><p>Vos étapes, vos appareils, vos lieux. Tout se règle atelier par atelier, en orthoprothèse comme en podo-orthèse. Track-Op s'adapte à une fabrication centralisée et aux sites éloignés.</p></div>
+      <div class="force"><span class="n">4</span><h3>Traçabilité</h3><p>Chaque appareil garde son histoire : étapes, dates, initiales, numéro de fabrication.</p></div>
+      <div class="force"><span class="n">5</span><h3>Rapports de suivi</h3><p>Bilan de fin de journée, retards, appareils prêts à livrer. Il se signe et il se garde.</p></div>
+      <div class="force"><span class="n">6</span><h3>Suivi des colis</h3><p>Une pièce partie en sous-traitance reste au planning : départ, retour prévu, suivi du transporteur.</p><span class="opt">Avec l'Agenda, en option</span></div>
+    </div>
+    <div class="forces-vis reveal">
+      <img src="assets/atouts-validation-suivi-souplesse.jpg" alt="Track-Op : chaque étape se valide, tout l'atelier le voit, vos étapes et pas les nôtres" loading="lazy" width="1080" height="1350">
+      <img src="assets/atouts-tracabilite-rapports-colis.jpg" alt="Track-Op : qui a fait quoi et quand, bilan de fin de journée, suivi des colis de sous-traitance" loading="lazy" width="1080" height="1350">
     </div>
   </div>
 </section>
@@ -1322,7 +1358,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
       Un abonnement mensuel, <span class="accent">sans surprise.</span>
     </h2>
     <p class="section-sub reveal d2">
-      Track-Op Planning s'adresse aux petites et moyennes structures : ateliers d'orthoprothèse, d'orthopédie et cabinets de podo-orthésistes.
+      Track-Op Planning s'adresse aux indépendants, aux petites et aux moyennes structures : ateliers d'orthoprothèse, d'orthopédie et cabinets de podo-orthésistes.
     </p>
 
     <div class="price-grid reveal">
@@ -1345,7 +1381,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
         </div>
         <div class="price-note">
           <div class="name">Une installation par structure</div>
-          <p>Chaque structure a sa propre installation. Une gestion centralisée sur plusieurs sites est possible en développement, on en discute.</p>
+          <p>Chaque structure a sa propre installation. Track-Op s'adapte à une fabrication centralisée et à plusieurs sites, on en discute.</p>
         </div>
         <div class="price-note">
           <div class="name">Les autres modules</div>
@@ -1402,7 +1438,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 
 <!-- ════ FOOTER ════ -->
 <footer>
-<!-- version du site : 2.2.00 -->
+<!-- version du site : 2.3.00 -->
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-logo">
@@ -1432,6 +1468,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
     </div>
     <div class="footer-col">
       <h4>Produit</h4>
+      <a href="#forces">Atouts</a>
       <a href="#demo">Démo interactive</a>
       <a href="#nouveautes">Nouveautés</a>
       <a href="presentation/">Présentation complète</a>
