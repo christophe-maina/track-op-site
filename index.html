@@ -734,6 +734,15 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 .forces-vis{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
 .forces-vis img{width:100%;height:auto;display:block}
 @media(max-width:900px){.forces-grid{grid-template-columns:1fr}.forces-vis{grid-template-columns:1fr}}
+
+/* ── Séparation V1 / V2 (site 2.4.00) ── */
+.v-sep{background:#FF9417;color:#111315;padding:72px 24px 64px;border-top:10px solid #111315}
+.v-sep-inner{max-width:1280px;margin:0 auto}
+.v-sep .v-tag{display:inline-block;background:#111315;color:#fff;font:800 14px Archivo,sans-serif;letter-spacing:3px;text-transform:uppercase;padding:7px 12px;margin-bottom:18px}
+.v-sep h2{font:900 clamp(40px,6vw,76px)/1 Archivo,sans-serif;letter-spacing:-2px;margin:0 0 16px;color:#111315}
+.v-sep p{font-size:20px;line-height:1.45;max-width:760px;margin:0;font-weight:500}
+.v-sep + .lancement{padding-top:72px}
+.nav-links a.nav-v2{color:var(--orange)}
 </style>
 </head>
 <body>
@@ -759,15 +768,13 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
     <span>Track<span class="op">Op</span></span>
   </a>
   <div class="nav-links">
-    <a href="#demo">Démo</a>
-    <a href="#nouveautes">Nouveautés</a>
-    <a href="presentation/">Présentation</a>
-    <a href="#how">Comment ça marche</a>
+    <a href="#forces">Atouts</a>
+    <a href="#demo">Le produit</a>
     <a href="#video">Vidéo</a>
+    <a href="#how">Comment ça marche</a>
     <a href="#data">Vos données</a>
-    <a href="#reference">Références</a>
-    <a href="#prereq">Prérequis</a>
     <a href="#tarif">Tarif</a>
+    <a href="#version2" class="nav-v2">Version 2 · février</a>
   </div>
   <a href="#contact" class="nav-cta">Demander une démo →</a>
   <div class="nav-progress" id="navProgress"></div>
@@ -775,71 +782,19 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 
 <div class="bandeau-v2" id="bandeauV2" role="region" aria-label="Annonce : version 2 en février 2027">
   <div class="bandeau-piste">
-    <div class="bandeau-lot"><span class="pt" aria-hidden="true"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#v2">Voir ce qui arrive →</a></div>
-    <div class="bandeau-lot" aria-hidden="true"><span class="pt"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#v2" tabindex="-1">Voir ce qui arrive →</a></div>
+    <div class="bandeau-lot"><span class="pt" aria-hidden="true"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#version2">Voir ce qui arrive →</a></div>
+    <div class="bandeau-lot" aria-hidden="true"><span class="pt"></span><span><b>Version 2 · février 2027</b> — la feuille de mesures arrive sur la tablette, devant le patient.</span><a href="#version2" tabindex="-1">Voir ce qui arrive →</a></div>
   </div>
   <button class="fermer" type="button" aria-label="Masquer l'annonce" onclick="document.body.classList.add('sans-bandeau');try{localStorage.setItem('bandeauV2','off')}catch(e){}">×</button>
 </div>
 <script>try{if(localStorage.getItem('bandeauV2')==='off')document.body.classList.add('sans-bandeau')}catch(e){}</script>
-
-<!-- ════ LANCEMENT V2 — décompte (site 1.10.00) ════ -->
-<section class="lancement" id="lancement" aria-labelledby="lancement-titre">
-  <div class="lancement-inner">
-    <div class="lancement-txt">
-      <span class="lancement-tag">15 février 2027 · version 2</span>
-      <h2 id="lancement-titre">Track-Op passe la <span class="accent">vitesse supérieure.</span></h2>
-      <p class="lancement-pour">Pour les <b>orthoprothésistes</b> et les <b>podo-orthésistes</b>.</p>
-      <ul class="lancement-points">
-        <li><span><b>Vos patients et vos équipes, reliés</b>, du rendez-vous à la livraison.</span></li>
-        <li><span><b>Gagnez du temps, gagnez en transparence</b> : tarifs, délais et suivi de chaque pièce, de la sortie du stock au dossier.</span></li>
-        <li><span><b>Une aide à la prescription conforme.</b></span></li>
-        <li><span><b>Zéro papier</b>, si vous le décidez.</span></li>
-      </ul>
-      <div class="decompte" id="decompte" role="timer" aria-live="off">
-        <div class="decompte-lib" id="decompteLib">Lancement dans</div>
-        <div class="decompte-cases" id="decompteCases">
-          <div class="decompte-case"><b id="dcJ">--</b><span>jours</span></div><div class="decompte-sep" aria-hidden="true">:</div>
-          <div class="decompte-case"><b id="dcH">--</b><span>heures</span></div><div class="decompte-sep" aria-hidden="true">:</div>
-          <div class="decompte-case"><b id="dcM">--</b><span>min</span></div><div class="decompte-sep" aria-hidden="true">:</div>
-          <div class="decompte-case"><b id="dcS">--</b><span>sec</span></div>
-        </div>
-      </div>
-      <div class="lancement-cta">
-        <a href="#contact" class="btn btn-primary">Demander une démo <span class="arrow">→</span></a>
-        <a href="#v2" class="btn btn-ghost">Voir ce qui arrive</a>
-      </div>
-    </div>
-    <figure class="lancement-film">
-      <video id="filmV2" src="assets/track-op-v2-lancement.mp4" poster="assets/track-op-v2-lancement.jpg" autoplay muted loop playsinline preload="auto" aria-label="Film d'annonce de la version 2 de Track-Op"></video>
-      <button type="button" class="lancement-son" id="filmSon" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="filmSonOnde" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" style="display:none"/><path id="filmSonCoupe" d="m16 9 5 6M21 9l-5 6"/></svg>
-        <span id="filmSonTxt">Activer le son</span>
-      </button>
-    </figure>
-  </div>
-</section>
-<script>
-(function(){
-  var CIBLE=new Date('2027-02-15T00:00:00-03:00').getTime(), z=function(n){return String(n).padStart(2,'0')};
-  function maj(){var r=Math.max(0,Math.floor((CIBLE-Date.now())/1000));
-    if(r<=0){document.getElementById('decompte').classList.add('lance');document.getElementById('decompteLib').textContent="C'est lancé";document.getElementById('decompteCases').style.display='none';return}
-    document.getElementById('dcJ').textContent=z(Math.floor(r/86400));document.getElementById('dcH').textContent=z(Math.floor(r%86400/3600));
-    document.getElementById('dcM').textContent=z(Math.floor(r%3600/60));document.getElementById('dcS').textContent=z(r%60);setTimeout(maj,1000-Date.now()%1000)}
-  maj();
-  var v=document.getElementById('filmV2'),b=document.getElementById('filmSon');
-  try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}catch(e){}
-  b.addEventListener('click',function(){var on=v.muted;v.muted=!on;if(on){v.currentTime=0;v.volume=.8;var p=v.play();if(p&&p.catch)p.catch(function(){})}
-    b.setAttribute('aria-pressed',on?'true':'false');document.getElementById('filmSonTxt').textContent=on?'Couper le son':'Activer le son';
-    document.getElementById('filmSonOnde').style.display=on?'':'none';document.getElementById('filmSonCoupe').style.display=on?'none':''});
-})();
-</script>
 
 <!-- ════ HERO ════ -->
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-tag reveal">
       <span class="pulse"></span>
-      EN ATELIER, TOUS LES JOURS
+      DISPONIBLE AUJOURD'HUI · VERSION 1
     </div>
     <h1 class="reveal d1">
       Chaque étape <span class="accent">validée.</span><br>
@@ -893,22 +848,6 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
       <img src="assets/atouts-validation-suivi-souplesse.jpg" alt="Track-Op : chaque étape se valide, tout l'atelier le voit, vos étapes et pas les nôtres" loading="lazy" width="1080" height="1350">
       <img src="assets/atouts-tracabilite-rapports-colis.jpg" alt="Track-Op : qui a fait quoi et quand, bilan de fin de journée, suivi des colis de sous-traitance" loading="lazy" width="1080" height="1350">
     </div>
-  </div>
-</section>
-
-<!-- ════ ANNONCE V2 — février 2027 ════ -->
-<section class="teaser-v2" id="v2">
-  <div class="teaser-inner">
-    <div class="teaser-txt reveal">
-      <span class="teaser-tag"><span class="pulse"></span>Février 2027 · version 2</span>
-      <h2>La mesure <span class="accent">quitte l'atelier.</span></h2>
-      <p>En déplacement, au domicile, à l'hôpital : on prend les mesures sur la tablette, le schéma s'affiche avec ses repères, et la fiche part à l'atelier en temps réel. Le travail est lancé avant même que vous soyez rentré. Les feuilles se règlent comme le reste du logiciel : chaque atelier compose les siennes.</p>
-      <a href="#nouveautes" class="btn btn-primary">Voir ce qui arrive <span class="arrow">→</span></a>
-    </div>
-    <figure class="teaser-img reveal d1">
-      <img src="assets/v2-mesures.jpg" alt="Écran de prise de mesures sur tablette : schéma coté d'une prothèse tibiale et champs de saisie" width="760" height="467" loading="lazy">
-      <figcaption>Version 2 · prise de mesures sur tablette</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -988,102 +927,6 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════ NOUVEAUTÉS — V2 février 2027 + 2026 (site 2.0.00) ════ -->
-<section class="section news" id="nouveautes">
-  <div class="section-inner">
-    <div class="eyebrow reveal">02 — Les nouveautés</div>
-    <h2 class="section-title reveal d1">
-      Ce que l'atelier a demandé, <span class="accent">livré.</span>
-    </h2>
-    <p class="section-sub reveal d2">
-      Chaque évolution de Track-Op naît d'une demande des ateliers qui s'en servent, éprouvée en production avant d'être livrée. Track-Op tourne aujourd'hui dans plusieurs ateliers, en orthopédie et en podologie. Voici ce qui arrive en février, puis les évolutions de 2026.
-    </p>
-
-    <div class="v2-bloc reveal">
-      <span class="v2-tag">Février 2027 · version 2</span>
-      <h3 class="v2-titre">La fiche part à l'atelier avant vous.</h3>
-      <p class="v2-chapo">Le logiciel devient nomade. Où que vous voyiez le patient, un nouvel appareil ou une nouvelle paire se programme sur place et part à l'atelier en temps réel, avec son schéma coté et sa feuille de travail. Les feuilles sont personnalisables au même titre que le logiciel : orthoprothèse et podo-orthèse sont deux métiers distincts, chacun compose les siennes.</p>
-      <div class="v2-grid">
-        <div class="v2-item"><h4>Vos feuilles, pas les nôtres</h4><p>Renommer une cote, changer son unité, en ajouter une, déplacer un repère sur le schéma, régler les adjonctions et leurs quantités. Rien n'est figé dans le logiciel.</p></div>
-        <div class="v2-item"><h4>Un logiciel protégé</h4><p>Track-Op est protégé par le droit d'auteur et la marque est déposée à l'INPI sous le n° 5260665. Vous travaillez sur un outil dont l'éditeur est identifié et engagé.</p></div>
-        <div class="v2-item"><h4>Nomade, et en temps réel</h4><p>Au cabinet, au domicile, à l'hôpital, en tournée : la fiche se crée sur place et arrive à l'atelier dans la seconde. Plus de carnet à ressaisir au retour, plus de journée perdue entre la consultation et le lancement.</p></div>
-        <div class="v2-item"><h4>Devis et documents officiels</h4><p>Le devis se prépare depuis la fiche. À la livraison, l'appareil part avec son numéro, son étiquette, son mode d'emploi et sa déclaration de conformité. Les pièces sorties et leurs numéros de lot suivent jusqu'aux documents remis au patient : l'information est là où vos obligations de traçabilité l'attendent.</p></div>
-        <div class="v2-item"><h4>Le suivi tient aussi sans atelier</h4><p>Fabrication sous-traitée : date d'envoi, retour attendu, ce qui est confié, délai dépassé signalé. Le dossier reste au planning pendant qu'il est dehors.</p></div>
-        <div class="v2-item"><h4>Les mesures restent sur l'appareil</h4><p>Seule la fiche de planning est synchronisée. Les mesures et les photos restent sur l'appareil qui les a prises.</p></div>
-        <div class="v2-item"><h4>Reprise intégrale</h4><p>À la mise à niveau, tous vos fichiers et toutes vos bases sont repris. Aucune ressaisie, et rien ne s'installe sans votre accord.</p></div>
-      </div>
-      <div class="v2-shots">
-        <figure><img src="assets/v2-mesures.jpg" alt="Prise de mesures sur tablette avec le schéma coté" width="760" height="467" loading="lazy"><figcaption>La mesure se pose sur le schéma, côté droit, gauche ou bilatéral.</figcaption></figure>
-        <figure><img src="assets/v2-feuilles.jpg" alt="Écran de correction d'une feuille de mesures" width="760" height="467" loading="lazy"><figcaption>Chaque atelier corrige ses feuilles : cotes, groupes, repères, adjonctions.</figcaption></figure>
-        <figure><img src="assets/v2-soustraitance.jpg" alt="Bloc sous-traitance sur la fiche : sous-traitant, dates, ce qui est confié" width="760" height="394" loading="lazy"><figcaption>Fabrication sous-traitée : dates d'envoi et de retour, délai dépassé signalé.</figcaption></figure>
-      </div>
-      <p class="v2-pied">Disponible en février 2027. Les ateliers déjà abonnés passent à la V2 à tarif avantageux. Track-Op est une marque déposée de C-TER.</p>
-    </div>
-
-    <p class="section-sub reveal d2">Et celles de 2026, déjà en service :</p>
-    <div class="news-grid reveal">
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Une page « Aujourd'hui » sur l'écran d'atelier</h3>
-        <p>La TV s'ouvre sur la journée : les <strong>rendez-vous du jour</strong>, prêts ou pas, ce qui doit sortir ce soir, et pour chacun ses pointages de la veille. Une personne absente ou sans fiche n'a pas de page.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Pointer en un appui</h3>
-        <p>Sur sa propre page, <strong>OK à la télécommande</strong> valide l'étape à son nom. Un second appui rattrape l'étape oubliée. Avant chaque essayage, un collègue contrôle.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Le bilan de fin de journée</h3>
-        <p>À la fermeture, l'écran liste ce qui n'est pas pointé, pas prêt ou sans nouvelles. Le responsable présent <strong>signe le bilan</strong>. Non signé, il revient le lendemain matin.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Les noms de famille chiffrés</h3>
-        <p>Le nom complet du patient est <strong>chiffré sur vos postes</strong> avec une phrase que seule votre équipe connaît. Le serveur, l'écran d'atelier et les sauvegardes ne voient que « Jean DUP. ».</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Une mise en route guidée</h3>
-        <p>Un nouvel atelier se configure en <strong>huit écrans</strong> : atelier, équipe, appareils, lieux, écran, noms, comptes, récapitulatif. Chaque nouveauté d'affichage s'active quand l'équipe est prête.</p>
-      </div>
-      <div class="how-card news-new">
-        <div class="news-tag">Octobre 2026</div>
-        <h3>Les nouveautés, version par version</h3>
-        <p>Une page <strong>Mises à jour</strong> dans l'administration liste ce que chaque version apporte. Un écran d'atelier peut garder son affichage d'avant : le code se met à jour, l'écran ne change pas.</p>
-      </div>
-      <div class="how-card">
-        <h3>La charge, heure par heure</h3>
-        <p>Pour chaque personne : les heures qui restent en rectification, fabrication et finitions, le rythme à tenir et la <strong>marge avant l'échéance la plus serrée</strong>. Absences et jours d'école déduits.</p>
-      </div>
-      <div class="how-card">
-        <h3>Des alertes avant le problème</h3>
-        <p><strong>Prêt la veille</strong> du rendez-vous, retards, fiches <strong>sans nouvelles depuis plusieurs jours</strong>, appareils en essai chez le patient, fiches sans technicien, départ de l'alternant à l'école.</p>
-      </div>
-      <div class="how-card">
-        <h3>Le pont vers le secrétariat</h3>
-        <p>À la livraison, chaque appareil reçoit son <strong>numéro de fabrication</strong> et son QR code de traçabilité. Le secrétariat retrouve tous les numéros sur une page dédiée et coche ceux reportés au dossier client.</p>
-      </div>
-      <div class="how-card">
-        <h3>Valider à la télécommande</h3>
-        <p>Depuis l'écran d'atelier, on fait avancer une étape sans quitter l'établi : la fiche, l'issue, <strong>qui valide</strong>. Le contrôle qualité s'intercale quand l'étape le demande.</p>
-      </div>
-      <div class="how-card">
-        <h3>Des accès personnels</h3>
-        <p>Un compte par personne, des <strong>postes approuvés</strong> par l'administrateur, une session qui se ferme seule sur les postes partagés, et des droits qui suivent les rôles.</p>
-      </div>
-      <div class="how-card">
-        <h3>L'alternance, prévue</h3>
-        <p>Un rôle à part entière : présence lue dans l'agenda de l'école, travail confié par un applicateur, et un rappel la veille de ce qui reste à son nom.</p>
-      </div>
-    </div>
-    <div class="news-cta reveal">
-      <a href="presentation/" class="btn btn-primary">Voir la présentation complète <span class="arrow">→</span></a>
-      <span>Chaque écran, capture à l'appui, sur un atelier de démonstration.</span>
     </div>
   </div>
 </section>
@@ -1393,6 +1236,179 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
   </div>
 </section>
 
+<!-- ════ SÉPARATION V1 / V2 (site 2.4.00) ════ -->
+<section class="v-sep" id="version2">
+  <div class="v-sep-inner">
+    <span class="v-tag">À venir</span>
+    <h2>Version 2, le 15 février 2027.</h2>
+    <p>Tout ce qui précède est disponible aujourd'hui, en version 1. Ce qui suit arrive avec la version 2. Les ateliers en version 1 y passent avec toutes leurs données.</p>
+  </div>
+</section>
+
+<!-- ════ LANCEMENT V2 — décompte (site 1.10.00) ════ -->
+<section class="lancement" id="lancement" aria-labelledby="lancement-titre">
+  <div class="lancement-inner">
+    <div class="lancement-txt">
+      <span class="lancement-tag">15 février 2027 · version 2</span>
+      <h2 id="lancement-titre">Track-Op passe la <span class="accent">vitesse supérieure.</span></h2>
+      <p class="lancement-pour">Pour les <b>orthoprothésistes</b> et les <b>podo-orthésistes</b>.</p>
+      <ul class="lancement-points">
+        <li><span><b>Vos patients et vos équipes, reliés</b>, du rendez-vous à la livraison.</span></li>
+        <li><span><b>Gagnez du temps, gagnez en transparence</b> : tarifs, délais et suivi de chaque pièce, de la sortie du stock au dossier.</span></li>
+        <li><span><b>Une aide à la prescription conforme.</b></span></li>
+        <li><span><b>Zéro papier</b>, si vous le décidez.</span></li>
+      </ul>
+      <div class="decompte" id="decompte" role="timer" aria-live="off">
+        <div class="decompte-lib" id="decompteLib">Lancement dans</div>
+        <div class="decompte-cases" id="decompteCases">
+          <div class="decompte-case"><b id="dcJ">--</b><span>jours</span></div><div class="decompte-sep" aria-hidden="true">:</div>
+          <div class="decompte-case"><b id="dcH">--</b><span>heures</span></div><div class="decompte-sep" aria-hidden="true">:</div>
+          <div class="decompte-case"><b id="dcM">--</b><span>min</span></div><div class="decompte-sep" aria-hidden="true">:</div>
+          <div class="decompte-case"><b id="dcS">--</b><span>sec</span></div>
+        </div>
+      </div>
+      <div class="lancement-cta">
+        <a href="#contact" class="btn btn-primary">Demander une démo <span class="arrow">→</span></a>
+        <a href="#version2" class="btn btn-ghost">Voir ce qui arrive</a>
+      </div>
+    </div>
+    <figure class="lancement-film">
+      <video id="filmV2" src="assets/track-op-v2-lancement.mp4" poster="assets/track-op-v2-lancement.jpg" autoplay muted loop playsinline preload="auto" aria-label="Film d'annonce de la version 2 de Track-Op"></video>
+      <button type="button" class="lancement-son" id="filmSon" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="filmSonOnde" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" style="display:none"/><path id="filmSonCoupe" d="m16 9 5 6M21 9l-5 6"/></svg>
+        <span id="filmSonTxt">Activer le son</span>
+      </button>
+    </figure>
+  </div>
+</section>
+<script>
+(function(){
+  var CIBLE=new Date('2027-02-15T00:00:00-03:00').getTime(), z=function(n){return String(n).padStart(2,'0')};
+  function maj(){var r=Math.max(0,Math.floor((CIBLE-Date.now())/1000));
+    if(r<=0){document.getElementById('decompte').classList.add('lance');document.getElementById('decompteLib').textContent="C'est lancé";document.getElementById('decompteCases').style.display='none';return}
+    document.getElementById('dcJ').textContent=z(Math.floor(r/86400));document.getElementById('dcH').textContent=z(Math.floor(r%86400/3600));
+    document.getElementById('dcM').textContent=z(Math.floor(r%3600/60));document.getElementById('dcS').textContent=z(r%60);setTimeout(maj,1000-Date.now()%1000)}
+  maj();
+  var v=document.getElementById('filmV2'),b=document.getElementById('filmSon');
+  try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}catch(e){}
+  b.addEventListener('click',function(){var on=v.muted;v.muted=!on;if(on){v.currentTime=0;v.volume=.8;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+    b.setAttribute('aria-pressed',on?'true':'false');document.getElementById('filmSonTxt').textContent=on?'Couper le son':'Activer le son';
+    document.getElementById('filmSonOnde').style.display=on?'':'none';document.getElementById('filmSonCoupe').style.display=on?'none':''});
+})();
+</script>
+
+<!-- ════ ANNONCE V2 — février 2027 ════ -->
+<section class="teaser-v2" id="v2">
+  <div class="teaser-inner">
+    <div class="teaser-txt reveal">
+      <span class="teaser-tag"><span class="pulse"></span>Février 2027 · version 2</span>
+      <h2>La mesure <span class="accent">quitte l'atelier.</span></h2>
+      <p>En déplacement, au domicile, à l'hôpital : on prend les mesures sur la tablette, le schéma s'affiche avec ses repères, et la fiche part à l'atelier en temps réel. Le travail est lancé avant même que vous soyez rentré. Les feuilles se règlent comme le reste du logiciel : chaque atelier compose les siennes.</p>
+      <a href="#nouveautes" class="btn btn-primary">Voir ce qui arrive <span class="arrow">→</span></a>
+    </div>
+    <figure class="teaser-img reveal d1">
+      <img src="assets/v2-mesures.jpg" alt="Écran de prise de mesures sur tablette : schéma coté d'une prothèse tibiale et champs de saisie" width="760" height="467" loading="lazy">
+      <figcaption>Version 2 · prise de mesures sur tablette</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ════ NOUVEAUTÉS — V2 février 2027 + 2026 (site 2.0.00) ════ -->
+<section class="section news" id="nouveautes">
+  <div class="section-inner">
+    <div class="eyebrow reveal">02 — Les nouveautés</div>
+    <h2 class="section-title reveal d1">
+      Ce que l'atelier a demandé, <span class="accent">livré.</span>
+    </h2>
+    <p class="section-sub reveal d2">
+      Chaque évolution de Track-Op naît d'une demande des ateliers qui s'en servent, éprouvée en production avant d'être livrée. Track-Op tourne aujourd'hui dans plusieurs ateliers, en orthopédie et en podologie. Voici ce qui arrive en février, puis les évolutions de 2026.
+    </p>
+
+    <div class="v2-bloc reveal">
+      <span class="v2-tag">Février 2027 · version 2</span>
+      <h3 class="v2-titre">La fiche part à l'atelier avant vous.</h3>
+      <p class="v2-chapo">Le logiciel devient nomade. Où que vous voyiez le patient, un nouvel appareil ou une nouvelle paire se programme sur place et part à l'atelier en temps réel, avec son schéma coté et sa feuille de travail. Les feuilles sont personnalisables au même titre que le logiciel : orthoprothèse et podo-orthèse sont deux métiers distincts, chacun compose les siennes.</p>
+      <div class="v2-grid">
+        <div class="v2-item"><h4>Vos feuilles, pas les nôtres</h4><p>Renommer une cote, changer son unité, en ajouter une, déplacer un repère sur le schéma, régler les adjonctions et leurs quantités. Rien n'est figé dans le logiciel.</p></div>
+        <div class="v2-item"><h4>Un logiciel protégé</h4><p>Track-Op est protégé par le droit d'auteur et la marque est déposée à l'INPI sous le n° 5260665. Vous travaillez sur un outil dont l'éditeur est identifié et engagé.</p></div>
+        <div class="v2-item"><h4>Nomade, et en temps réel</h4><p>Au cabinet, au domicile, à l'hôpital, en tournée : la fiche se crée sur place et arrive à l'atelier dans la seconde. Plus de carnet à ressaisir au retour, plus de journée perdue entre la consultation et le lancement.</p></div>
+        <div class="v2-item"><h4>Devis et documents officiels</h4><p>Le devis se prépare depuis la fiche. À la livraison, l'appareil part avec son numéro, son étiquette, son mode d'emploi et sa déclaration de conformité. Les pièces sorties et leurs numéros de lot suivent jusqu'aux documents remis au patient : l'information est là où vos obligations de traçabilité l'attendent.</p></div>
+        <div class="v2-item"><h4>Le suivi tient aussi sans atelier</h4><p>Fabrication sous-traitée : date d'envoi, retour attendu, ce qui est confié, délai dépassé signalé. Le dossier reste au planning pendant qu'il est dehors.</p></div>
+        <div class="v2-item"><h4>Les mesures restent sur l'appareil</h4><p>Seule la fiche de planning est synchronisée. Les mesures et les photos restent sur l'appareil qui les a prises.</p></div>
+        <div class="v2-item"><h4>Reprise intégrale</h4><p>À la mise à niveau, tous vos fichiers et toutes vos bases sont repris. Aucune ressaisie, et rien ne s'installe sans votre accord.</p></div>
+      </div>
+      <div class="v2-shots">
+        <figure><img src="assets/v2-mesures.jpg" alt="Prise de mesures sur tablette avec le schéma coté" width="760" height="467" loading="lazy"><figcaption>La mesure se pose sur le schéma, côté droit, gauche ou bilatéral.</figcaption></figure>
+        <figure><img src="assets/v2-feuilles.jpg" alt="Écran de correction d'une feuille de mesures" width="760" height="467" loading="lazy"><figcaption>Chaque atelier corrige ses feuilles : cotes, groupes, repères, adjonctions.</figcaption></figure>
+        <figure><img src="assets/v2-soustraitance.jpg" alt="Bloc sous-traitance sur la fiche : sous-traitant, dates, ce qui est confié" width="760" height="394" loading="lazy"><figcaption>Fabrication sous-traitée : dates d'envoi et de retour, délai dépassé signalé.</figcaption></figure>
+      </div>
+      <p class="v2-pied">Disponible en février 2027. Les ateliers déjà abonnés passent à la V2 à tarif avantageux. Track-Op est une marque déposée de C-TER.</p>
+    </div>
+
+    <p class="section-sub reveal d2">Et celles de 2026, déjà en service :</p>
+    <div class="news-grid reveal">
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Une page « Aujourd'hui » sur l'écran d'atelier</h3>
+        <p>La TV s'ouvre sur la journée : les <strong>rendez-vous du jour</strong>, prêts ou pas, ce qui doit sortir ce soir, et pour chacun ses pointages de la veille. Une personne absente ou sans fiche n'a pas de page.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Pointer en un appui</h3>
+        <p>Sur sa propre page, <strong>OK à la télécommande</strong> valide l'étape à son nom. Un second appui rattrape l'étape oubliée. Avant chaque essayage, un collègue contrôle.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Le bilan de fin de journée</h3>
+        <p>À la fermeture, l'écran liste ce qui n'est pas pointé, pas prêt ou sans nouvelles. Le responsable présent <strong>signe le bilan</strong>. Non signé, il revient le lendemain matin.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Les noms de famille chiffrés</h3>
+        <p>Le nom complet du patient est <strong>chiffré sur vos postes</strong> avec une phrase que seule votre équipe connaît. Le serveur, l'écran d'atelier et les sauvegardes ne voient que « Jean DUP. ».</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Une mise en route guidée</h3>
+        <p>Un nouvel atelier se configure en <strong>huit écrans</strong> : atelier, équipe, appareils, lieux, écran, noms, comptes, récapitulatif. Chaque nouveauté d'affichage s'active quand l'équipe est prête.</p>
+      </div>
+      <div class="how-card news-new">
+        <div class="news-tag">Octobre 2026</div>
+        <h3>Les nouveautés, version par version</h3>
+        <p>Une page <strong>Mises à jour</strong> dans l'administration liste ce que chaque version apporte. Un écran d'atelier peut garder son affichage d'avant : le code se met à jour, l'écran ne change pas.</p>
+      </div>
+      <div class="how-card">
+        <h3>La charge, heure par heure</h3>
+        <p>Pour chaque personne : les heures qui restent en rectification, fabrication et finitions, le rythme à tenir et la <strong>marge avant l'échéance la plus serrée</strong>. Absences et jours d'école déduits.</p>
+      </div>
+      <div class="how-card">
+        <h3>Des alertes avant le problème</h3>
+        <p><strong>Prêt la veille</strong> du rendez-vous, retards, fiches <strong>sans nouvelles depuis plusieurs jours</strong>, appareils en essai chez le patient, fiches sans technicien, départ de l'alternant à l'école.</p>
+      </div>
+      <div class="how-card">
+        <h3>Le pont vers le secrétariat</h3>
+        <p>À la livraison, chaque appareil reçoit son <strong>numéro de fabrication</strong> et son QR code de traçabilité. Le secrétariat retrouve tous les numéros sur une page dédiée et coche ceux reportés au dossier client.</p>
+      </div>
+      <div class="how-card">
+        <h3>Valider à la télécommande</h3>
+        <p>Depuis l'écran d'atelier, on fait avancer une étape sans quitter l'établi : la fiche, l'issue, <strong>qui valide</strong>. Le contrôle qualité s'intercale quand l'étape le demande.</p>
+      </div>
+      <div class="how-card">
+        <h3>Des accès personnels</h3>
+        <p>Un compte par personne, des <strong>postes approuvés</strong> par l'administrateur, une session qui se ferme seule sur les postes partagés, et des droits qui suivent les rôles.</p>
+      </div>
+      <div class="how-card">
+        <h3>L'alternance, prévue</h3>
+        <p>Un rôle à part entière : présence lue dans l'agenda de l'école, travail confié par un applicateur, et un rappel la veille de ce qui reste à son nom.</p>
+      </div>
+    </div>
+    <div class="news-cta reveal">
+      <a href="presentation/" class="btn btn-primary">Voir la présentation complète <span class="arrow">→</span></a>
+      <span>Chaque écran, capture à l'appui, sur un atelier de démonstration.</span>
+    </div>
+  </div>
+</section>
+
 <!-- ════ CTA FINAL ════ -->
 <section class="cta-final" id="contact">
   <div class="cta-final-inner">
@@ -1438,7 +1454,7 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 
 <!-- ════ FOOTER ════ -->
 <footer>
-<!-- version du site : 2.3.01 -->
+<!-- version du site : 2.4.00 -->
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-logo">
