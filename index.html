@@ -744,6 +744,12 @@ footer{border-top:1px solid var(--line);padding:60px 32px 32px;background:var(--
 .v-sep + .lancement{padding-top:72px}
 .nav-links a.nav-v2{color:var(--orange)}
 body.sans-bandeau{--h-bandeau:0px}
+.v-cartes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px;max-width:1100px}
+.v-carte{background:#111315;color:#fff;padding:28px 28px 26px}
+.v-carte .k{font:800 13px Archivo,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#FF9417}
+.v-carte h3{font:900 30px/1.06 Archivo,sans-serif;letter-spacing:-.8px;margin:10px 0 10px;color:#fff}
+.v-sep .v-carte p{font-size:17px;line-height:1.45;color:#d6dde1;max-width:none;font-weight:400}
+@media(max-width:800px){.v-cartes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1305,6 +1311,10 @@ body.sans-bandeau{--h-bandeau:0px}
     <span class="v-tag">À venir</span>
     <h2>Version 2, le 15 février 2027.</h2>
     <p>Tout ce qui précède est disponible aujourd'hui, en version 1. Ce qui suit arrive avec la version 2. Les ateliers en version 1 y passent avec toutes leurs données.</p>
+    <div class="v-cartes">
+      <div class="v-carte"><span class="k">Feuilles de mesures</span><h3>La mesure part à l'atelier.</h3><p>Sur tablette ou téléphone, devant le patient. La feuille est réglée par votre atelier, et la fiche arrive au planning dès qu'elle est remplie.</p></div>
+      <div class="v-carte"><span class="k">Aide à la prescription</span><h3>Une aide à la prescription conforme.</h3><p>Le prescripteur décrit l'appareil en langage clinique, sans code à chercher. Moins d'allers-retours pour l'atelier.</p></div>
+    </div>
   </div>
 </section>
 
@@ -1460,7 +1470,7 @@ body.sans-bandeau{--h-bandeau:0px}
 
 <!-- ════ FOOTER ════ -->
 <footer>
-<!-- version du site : 2.4.01 -->
+<!-- version du site : 2.5.00 -->
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-logo">
