@@ -40,6 +40,8 @@ body{background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMac
 #btnLancer{display:flex;align-items:center;gap:14px;background:var(--orange);border:none;color:#fff;font-size:clamp(17px,2.6vw,22px);font-weight:800;border-radius:60px;padding:18px 38px;cursor:pointer;box-shadow:0 0 44px rgba(232,116,59,.45);transition:transform .15s}
 #btnLancer:hover{transform:scale(1.04)}
 #sansSon{background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:14px}
+.retour{position:fixed;left:12px;top:10px;z-index:60;font-size:14px;font-weight:600;color:#fff;background:rgba(8,16,38,.9);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:6px;text-decoration:none}
+.retour:hover{border-color:#fff}
 .version{position:fixed;right:12px;top:10px;font-size:11px;color:var(--muted);opacity:.7;z-index:60}
 /* ——— animations des vignettes (déclenchées par .scene.anime) ——— */
 .scene svg .a{opacity:0}
@@ -64,6 +66,8 @@ body{background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMac
 </style>
 </head>
 <body>
+<a class="retour" id="retourSite" href="/">← Retour au site</a>
+<script>if(window.self!==window.top){document.getElementById("retourSite").style.display="none";}</script>
 <div class="version">Track-Op · visite 1.2.02</div>
 
 <!-- ═══════════ ÉCRAN D'OUVERTURE ═══════════ -->
