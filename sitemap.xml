@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://track-op.fr/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://track-op.fr/visite/</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://track-op.fr/presentation/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
+  <url><loc>https://track-op.fr/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://track-op.fr/orthoprothese.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://track-op.fr/podo-orthese.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://track-op.fr/presentation/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://track-op.fr/visite/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://track-op.fr/cgv.html</loc><changefreq>yearly</changefreq></url>
 </urlset>
